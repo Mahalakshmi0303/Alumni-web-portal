@@ -1,0 +1,58 @@
+body{
+    background : black;
+    font-family: serif;
+    
+}
+video{
+    margin-left: -46%;
+    position: absolute;
+    margin-top: 1%;  
+    border-radius: 50px;
+    width:90.5%;
+    height:110%;
+}
+label{
+    display:inline-block;
+    cursor:pointer;
+    color:goldenrod;
+    background-color:transparent;
+    border-radius: 30px;
+    padding:10px 14px;
+    box-shadow:10px 10px 75px  goldenrod;
+}
+h1{
+    color:goldenrod;
+    font-size: 3; 
+    text-shadow:2px 2px 3px goldenrod;
+}
+.fpara{
+    color:goldenrod;  
+        background:transparent;
+        width:95%;
+        position:absolute;
+        height:150vh; 
+        border-radius:40px;
+        border:3px solid black;
+        margin-left: 1rem;
+        margin-top:55%;
+
+}
+.fpara:hover{
+    -webkit-box-shadow:25px 20px 75px 10px goldenrod;
+    -moz-box-shadow:25px 20px 75px 10px goldenrod;
+    box-shadow:25px 20px 75px 10px goldenrod;
+
+}
+
+#par{
+    display:none;
+}
+#par:checked~.spara{
+    display:block;
+}
+#par:checked~ label{
+    display:none;
+}
+.spara{
+    display:none;
+}

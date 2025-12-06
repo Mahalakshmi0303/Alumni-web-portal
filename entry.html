@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search</title>
+</head>
+<style>
+    .www{
+        
+    margin: 30px auto;
+    max-width: 600px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    background:transparent;
+    box-sizing: border-box;
+}
+.www:hover{
+    -webkit-box-shadow:25px 20px 75px 10px white;
+    -moz-box-shadow:25px 20px 75px 10px white;
+    box-shadow:15px 10px 55px 10px white;
+    }
+
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #fff;
+    text-shadow: 2px 1px 2px white;
+}
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+   
+    
+}
+
+input[type="submit"] {
+    background:transparent;
+    color: #fff; 
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-shadow: 2px 3px 3px white;
+}
+
+
+input[type="submit"]:hover {
+   -webkit-box-shadow:15px 10px 35px 5px white;
+    -moz-box-shadow:15px 10px 35px 5px white;
+    box-shadow:10px 5px 30px 5px white;
+    }
+
+
+
+body{
+    background-color: black;
+
+}
+#nd{
+    color: white;
+    text-shadow: 3px 3px 3px white;
+}
+    
+</style>
+<body>
+    <h1><marquee id="nd"  direction="right">Search StudentName...</marquee>  </h1>
+    <div class="www">
+    <form method="POST" action="entry.php">
+        <label for="search_roll_number">Search StudentName:</label>
+        <input type="text" name="search" id="search_roll_number" autocomplete="off"  placeholder="Enter StudentName....">
+        <input type="submit" name="submit">
+    </form>
+    </div>
+</body>
+</html>

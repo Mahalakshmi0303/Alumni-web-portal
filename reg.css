@@ -1,0 +1,141 @@
+body{
+    background : black;
+}
+.form{
+    height:264vh;
+    background:transparent;
+    position:absolute;
+    width:40%;
+    margin-left: 25rem;
+    border-radius:65px;
+    color:goldenrod;
+    text-shadow: 1px 2px 2px goldenrod;
+    
+}
+.form:hover{
+    -webkit-box-shadow:25px 20px 75px 10px goldenrod;
+    -moz-box-shadow:25px 20px 75px 10px goldenrod;  
+    box-shadow:25px 20px 75px 10px goldenrod;
+    }
+h1{
+    color:goldenrod;
+    text-shadow: 3px 3px 3px goldenrod;
+}
+#name{
+    padding:10px 40px;
+    border-radius: 30px;
+    background:transparent;
+    color: goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+}
+#dob{
+    padding:10px 40px;
+    border-radius: 30px;
+    background:transparent;
+    color: goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+}
+#batch{
+    padding:10px 40px;
+    border-radius: 30px;
+    background:transparent;
+    color: goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+}
+#mail{
+    padding:10px 40px;
+    border-radius: 30px;
+    background:transparent;
+    color: goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+}
+#gender{
+    padding:10px 40px;
+    border-radius: 30px;
+    background:transparent;
+    color:goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+}
+#phno{
+    padding:10px 40px;
+    border-radius: 30px;
+    background:transparent;
+    color: goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+}
+#cur{
+    padding: 10px 40px;
+    border-radius:30px;
+    background:transparent;
+    color:goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+}
+#comname{
+    padding:10px 40px;
+    border-radius: 30px;
+    background:transparent;
+    color: goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+}
+#jobname
+{
+    padding:10px 40px;
+    border-radius: 30px;
+    background:transparent;
+    color: goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+}
+#comadd{
+    padding:10px 40px;
+    border-radius: 30px;
+    background:transparent;
+    color: goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+}
+#pg{
+    padding:10px 40px;
+    border-radius: 30px;
+    background:transparent;
+    color: goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+}
+#colname{
+    padding:10px 40px;
+    border-radius: 30px;
+    background:transparent;
+    color: goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+}
+#coladd{
+    padding:8px 40px;
+    border-radius: 30px;
+    background:transparent;
+    color: goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+}
+#app{
+    padding:10px 28px;
+    border-radius: 30px;
+    background:transparent;
+    color: goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+
+}
+#id{
+    padding:10px 28px;
+    border-radius: 30px;
+    background:transparent;
+    color: goldenrod;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+
+}
+
+#sub{
+    padding: 15px 15px;
+    background: transparent;
+    font-size: medium;
+    color: goldenrod;
+    border-radius:40px;
+    box-shadow: 3px 3px 3px 3px goldenrod;
+
+}
